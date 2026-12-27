@@ -21,7 +21,8 @@ if f:
     diz("rubberband" in subprocess.run([f, "-hide_banner", "-filters"], capture_output=True, text=True).stdout, "ffmpeg completo (rubberband)", "instale a versão 'full' (Gyan.FFmpeg)")
 import cv2, faster_whisper, librosa, PIL, scipy, torch, transformers  # noqa: E401,F401
 diz(True, "bibliotecas do Python", "")
-for g in sorted({m["grupo"] for m in (L := json.loads((RAIZ / "modelos.json").read_text(encoding="utf-8")))}):
+L = json.loads((RAIZ / "modelos.json").read_text(encoding="utf-8"))
+for g in sorted({m["grupo"] for m in L}):
     diz(all((RAIZ / m["arquivo"]).exists() and (RAIZ / m["arquivo"]).stat().st_size == m["bytes"] for m in L if m["grupo"] == g), f"modelo {g}", f"uv run baixar_modelos.py {g}")
 for g in ("narrador", "seed-vc"):
     diz((RAIZ / "modelos" / g / "codigo").is_dir(), f"código {g}", f"uv run baixar_modelos.py {g}")

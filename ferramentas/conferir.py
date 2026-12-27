@@ -59,7 +59,7 @@ if a.musica:
 d = abs(np.diff(m, 2))
 c = d[:len(d) // 240 * 240].reshape(-1, 240).max(1)
 r = c / (np.array([np.median(c[max(0, i - 20):i + 20]) for i in range(len(c))]) + 3e-4)
-print("      ataques mais bruscos (confira se são consoante ou batida, e não emenda):", sorted({round(i * 240 / SR, 1) for i in np.argsort(-r)[:8]}))
+print("      ataques mais bruscos (confira se são consoante ou batida, e não emenda):", sorted({round(float(i * 240 / SR), 1) for i in np.argsort(-r)[:8]}))
 
 # ---------- fala ----------
 from faster_whisper import WhisperModel
@@ -82,7 +82,7 @@ if not a.sem_laco:
     item(e < 1.5, f"último quadro igual ao primeiro (diferença {e:.2f}; alvo abaixo de 1,5)")
 s = np.array([abs(v - u).mean() for u, v in zip(liso, liso[1:])])
 base = np.array([np.median(s[max(0, i - 8):i + 9]) for i in range(len(s))])
-print("      saltos de imagem (têm de ser só os cortes planejados):", sorted({round((i + 1) / fps, 1) for i in np.where(s > 4 * base + .6)[0]}))
+print("      saltos de imagem (têm de ser só os cortes planejados):", sorted({round(float((i + 1) / fps), 1) for i in np.where(s > 4 * base + .6)[0]}))
 pasta = a.video.parent / "conferencia"
 pasta.mkdir(exist_ok=True)
 R = []
