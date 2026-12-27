@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+modelos/
+entrada/*
+saida/*
+!entrada/.gitkeep
+!saida/.gitkeep
+tomadas/
+roteiros/**/som.wav
+roteiros/**/imagem.mp4
+.claude/settings.local.json

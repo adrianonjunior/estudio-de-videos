@@ -1,0 +1,11 @@
+[
+ {"bloco": "b1", "fala": "A gente devia ter calado a boca."},
+ {"bloco": "b2", "fala": "Você conhece a teoria da floresta negra?"},
+ {"bloco": "b3", "fala": "Imagine que você está sozinho numa floresta, à noite. Você escuta um passo. E ele não é seu."},
+ {"bloco": "b4", "fala": "Tem alguma coisa ali com você. Você grita por ajuda, ou fica quieto?"},
+ {"bloco": "b5", "fala": "Quem ainda está vivo nessa floresta aprendeu a ficar quieto. Porque quem gritou... foi encontrado."},
+ {"bloco": "b6", "fala": "A teoria diz que o universo é essa floresta. É por isso que a gente olha para o céu, vê bilhões de estrelas, e não escuta nada."},
+ {"bloco": "b7", "fala": "Talvez não esteja vazio. Talvez todos estejam quietos."},
+ {"bloco": "b8", "fala": "Só que em 2008, a gente gritou. Uma antena enviou quinhentas e uma mensagens para uma estrela aqui perto.", "dito": "Só que em dois-mil-e-oito, a gente gritou. Uma antena enviou quinhentas e uma mensagens para uma estrela aqui perto."},
+ {"bloco": "b9", "fala": "Elas ainda estão a caminho. E em 2029, o grito chega.", "dito": "Elas ainda estão a caminho. E em dois-mil-e-vinte-e-nove, o grito chega."}
+]

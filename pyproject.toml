@@ -1,0 +1,30 @@
+[project]
+name = "edicao-de-videos"
+version = "1.0"
+requires-python = "==3.13.*"
+dependencies = [
+    "whisperx==3.8.6",
+    "librosa==1.1.0",
+    "torch",
+    "torchaudio",
+    "torchvision",
+    "opencv-python-headless>=5.1.0.95",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32'"]
+exclude-newer = "2026-12-19T00:00:00Z" # evita pacotes publicados há poucos dias
+
+# whisperX 3.8.6 prende versões antigas com falhas conhecidas; o limite já saiu do código principal deles
+override-dependencies = ["huggingface-hub>=1", "transformers>=5.10"]
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchaudio = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

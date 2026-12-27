@@ -1,0 +1,25 @@
+# Copie este arquivo, troque os nomes e rode:  uv run editar.py montar roteiros/seu-roteiro.toml
+# Os vídeos e a música ficam na pasta "entrada".
+
+formato = "vertical"        # vertical (Reels/TikTok/Shorts), horizontal (YouTube) ou quadrado
+fps = 30
+musica = "musica.mp3"       # apague esta linha se não quiser música
+musica_inicio = 0           # começa a música a partir deste segundo
+volume_musica = 0.8         # com alguém falando, use 0.15
+
+[[clipe]]
+arquivo = "cena1.mp4"
+inicio = 2.0
+batidas = 4                 # o corte cai na 4ª batida seguinte
+
+[[clipe]]
+arquivo = "cena2.mp4"
+batidas = 2
+velocidade = 0.5            # câmera lenta (2 = dobro da velocidade)
+volume = 0                  # sem o som original
+
+[[clipe]]
+arquivo = "cena1.mp4"
+inicio = 10.0
+fim = 13.5                  # sem batida: corte por tempo
+filtro = "hue=s=0,vignette" # opcional: qualquer efeito do ffmpeg (aqui, preto e branco com vinheta)
